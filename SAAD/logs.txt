@@ -1,0 +1,206 @@
+[2026-11-27 10:36:00] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 10:36:00] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: ECHEC - Identifiants invalides
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: ADD_SALLE (Salle Test T1) | Résultat: SUCCES (ID=7)
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: UPDATE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: ADD_RESERVATION (Salle=7, 2026-12-10 08:30-10:30) | Résultat: SUCCES (ID=4)
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: UPDATE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: CANCEL_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: DELETE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: DELETE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: sara@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: youssef@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:00] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: saad@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:00-12:00) | Résultat: SUCCES (ID=5)
+[2026-11-27 10:36:00] | Utilisateur: sara@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:30-12:30) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (10:00 - 12:00).
+[2026-11-27 10:36:00] | Utilisateur: youssef@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 11:00-13:00) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (10:00 - 12:00).
+[2026-11-27 10:36:00] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:00] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 10:36:01] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 10:36:01] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:01] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:01] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 10:36:17] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: ECHEC - Identifiants invalides
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: ADD_SALLE (Salle Test T1) | Résultat: SUCCES (ID=7)
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: UPDATE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: ADD_RESERVATION (Salle=7, 2026-12-10 08:30-10:30) | Résultat: SUCCES (ID=4)
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: UPDATE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: CANCEL_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: DELETE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: DELETE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: sara@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: youssef@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: youssef@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 11:00-13:00) | Résultat: SUCCES (ID=5)
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:00-12:00) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (11:00 - 13:00).
+[2026-11-27 10:36:17] | Utilisateur: sara@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:30-12:30) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (11:00 - 13:00).
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 10:36:17] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:36:17] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:36:17] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 10:42:51] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-27 10:42:51] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 10:44:03] | Utilisateur: admin@ecole.ma | Opération: ADD_SALLE (SALLE 3) | Résultat: SUCCES (ID=7)
+[2026-11-27 10:44:10] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:44:23] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 10:47:08] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:47:16] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 10:48:29] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 10:59:58] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-27 10:59:58] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 11:00:34] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 11:09:07] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-27 11:09:07] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 11:11:05] | Utilisateur: admin@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-05 09:00-11:00) | Résultat: SUCCES (ID=4)
+[2026-11-27 11:11:37] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 11:13:06] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 11:13:24] | Utilisateur: admin@ecole.ma | Opération: EXPORT_CSV | Résultat: SUCCES (reservations_export.csv)
+[2026-11-27 11:16:28] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 11:28:42] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-27 11:28:42] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 11:29:08] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 11:54:29] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-27 11:54:29] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 11:54:31] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:28] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: ECHEC - Identifiants invalides
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: ADD_SALLE (Salle Test T1) | Résultat: SUCCES (ID=7)
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: UPDATE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: ADD_RESERVATION (Salle=7, 2026-12-10 08:30-10:30) | Résultat: SUCCES (ID=4)
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: UPDATE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: CANCEL_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: DELETE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: DELETE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: sara@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: youssef@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:00-12:00) | Résultat: SUCCES (ID=5)
+[2026-11-27 12:08:29] | Utilisateur: sara@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:30-12:30) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (10:00 - 12:00).
+[2026-11-27 12:08:29] | Utilisateur: youssef@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 11:00-13:00) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (10:00 - 12:00).
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:08:29] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:29] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:29] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:08:43] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5066)
+[2026-11-27 12:08:43] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:08:45] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:08:45] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:10:13] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5067)
+[2026-11-27 12:10:13] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:10:15] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:10:15] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:11:36] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5067)
+[2026-11-27 12:11:36] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:11:39] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:11:39] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:12:04] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5067)
+[2026-11-27 12:12:04] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:07] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:12:07] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:12:08] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: ECHEC - Identifiants invalides
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: ADD_SALLE (Salle Test T1) | Résultat: SUCCES (ID=7)
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: UPDATE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: ADD_RESERVATION (Salle=7, 2026-12-10 08:30-10:30) | Résultat: SUCCES (ID=4)
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: UPDATE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: CANCEL_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: DELETE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: DELETE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: sara@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: youssef@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:00-12:00) | Résultat: SUCCES (ID=5)
+[2026-11-27 12:12:08] | Utilisateur: youssef@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 11:00-13:00) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (10:00 - 12:00).
+[2026-11-27 12:12:08] | Utilisateur: sara@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:30-12:30) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (10:00 - 12:00).
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:12:08] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:12:08] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-27 12:12:08] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-27 12:27:44] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-27 12:27:44] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-27 12:28:00] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 16:46:52] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-28 16:46:52] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 16:47:43] | Utilisateur: saad@ecole.ma | Opération: ADD_RESERVATION (Salle=3, 2026-12-05 09:00-11:00) | Résultat: SUCCES (ID=5)
+[2026-11-28 16:54:28] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 16:54:52] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-28 16:54:52] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 16:54:58] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 16:55:01] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 16:55:06] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-28 17:25:59] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: ECHEC - Identifiants invalides
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: ADD_SALLE (Salle Test T1) | Résultat: SUCCES (ID=7)
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: UPDATE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: ADD_RESERVATION (Salle=7, 2026-12-10 08:30-10:30) | Résultat: SUCCES (ID=4)
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: UPDATE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: CANCEL_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: DELETE_RESERVATION (ID=4) | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: DELETE_SALLE (ID=7) | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: sara@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: youssef@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:25:59] | Utilisateur: youssef@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: sara@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: youssef@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 11:00-13:00) | Résultat: SUCCES (ID=5)
+[2026-11-28 17:25:59] | Utilisateur: saad@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:00-12:00) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (11:00 - 13:00).
+[2026-11-28 17:25:59] | Utilisateur: sara@ecole.ma | Opération: ADD_RESERVATION (Salle=1, 2026-12-20 10:30-12:30) | Résultat: CONFLIT - Salle indisponible : créneau en conflit avec la réservation #5 (11:00 - 13:00).
+[2026-11-28 17:25:59] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:25:59] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-28 17:26:00] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5055)
+[2026-11-28 17:26:00] | Utilisateur: saad@ecole.ma | Opération: LOGIN | Résultat: SUCCES (USER)
+[2026-11-28 17:26:00] | Utilisateur: saad@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:26:00] | Utilisateur: SERVEUR | Opération: STOP_SERVER | Résultat: ARRETE
+[2026-11-28 17:27:23] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-28 17:27:23] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-28 17:27:57] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:29:58] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-28 17:29:58] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-28 17:30:01] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
+[2026-11-28 17:31:14] | Utilisateur: SERVEUR | Opération: START_SERVER | Résultat: SUCCES (port 5000)
+[2026-11-28 17:31:14] | Utilisateur: admin@ecole.ma | Opération: LOGIN | Résultat: SUCCES (ADMIN)
+[2026-11-28 17:31:19] | Utilisateur: admin@ecole.ma | Opération: LOGOUT | Résultat: SUCCES
